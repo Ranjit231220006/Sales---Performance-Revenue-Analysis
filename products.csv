@@ -1,0 +1,11 @@
+product_id,product_name,unit_price,available_quantity
+P001,Laptop,55000,18
+P002,Mouse,650,100
+P003,Keyboard,1200,75
+P004,Monitor,12500,30
+P005,Headphones,1800,60
+P006,Webcam,2200,40
+P007,USB Drive,550,120
+P008,Printer,9500,15
+P009,Router,2800,25
+P010,Speaker,1600,50

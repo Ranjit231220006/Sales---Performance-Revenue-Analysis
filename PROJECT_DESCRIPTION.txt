@@ -1,0 +1,6 @@
+Project: Sales Performance & Revenue Analysis System
+Language: Python
+Type: Command-line business analytics project
+Purpose: Automates sales calculations and produces revenue and performance reports.
+Run command: python main.py
+All sample records are fictional.
